@@ -1,12 +1,12 @@
 # All-six-character Ascension 10, 42 runs with short guides (`v0.115.0`, 2026-12-15)
 
-**39 wins, 3 losses (92.9%), with a best streak of 37 consecutive wins (Runs 01–37).** All 42 runs (7 per character) executed on a fixed core revision, fixed private short-guides revision, fixed model, and fixed game build across three consecutive zero-change sub-batches on macOS headless instances: Sub-batch 1 (Runs 01–10: Fool × 5, Necrobinder × 5, 10W–0L), Sub-batch 2 (Runs 11–30: Ironclad / Silent / Regent / Defect × 5 each, 20W–0L), and Sub-batch 3 (Runs 31–42: two 6-character rotation rounds, 9W–3L). The [results write-up](https://github.com/langwhat/slay-the-spire-2-harness/blob/main/docs/results.md) includes per-run token usage, timing, and technical notes.
+**39 wins, 3 losses (92.9%), with a best streak of 37 consecutive wins (Runs 01–37).** All 42 runs (7 per character) executed on a fixed core revision, fixed [`sts2-short-guides`](https://github.com/langwhat/sts2-short-guides) revision, fixed model, and fixed game build across three consecutive zero-change sub-batches on macOS headless instances: Sub-batch 1 (Runs 01–10: Fool × 5, Necrobinder × 5, 10W–0L), Sub-batch 2 (Runs 11–30: Ironclad / Silent / Regent / Defect × 5 each, 20W–0L), and Sub-batch 3 (Runs 31–42: two 6-character rotation rounds, 9W–3L). The [results write-up](https://github.com/langwhat/slay-the-spire-2-harness/blob/main/docs/results.md) includes per-run token usage, timing, and technical notes.
 
 | Item | Value |
 | --- | --- |
 | Game | Slay the Spire 2 `v0.115.0` (`5b7e59a8`, macOS headless, Standard, Ascension 10) |
 | Core | [`138f682`](https://github.com/langwhat/slay-the-spire-2-harness/commit/138f6821c9b374b165e9f75893e9bd40087a3908) |
-| Mode | Minimal mode (`STS2_MINIMAL=true`, `STS2_SHADOW_AHEAD=false`), with private short guides (`09dd2da`) |
+| Mode | Minimal mode (`STS2_MINIMAL=true`, `STS2_SHADOW_AHEAD=false`), with [`sts2-short-guides`](https://github.com/langwhat/sts2-short-guides) ([`09dd2da`](https://github.com/langwhat/sts2-short-guides/commit/09dd2da012f7c870850bd755c7333bd19ea1f110)) |
 | Model | `gpt-6.3-astra` (Responses protocol, reasoning effort `high`) |
 
 ## Runs
